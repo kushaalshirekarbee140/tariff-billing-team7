@@ -1,0 +1,12 @@
+{
+  "contract_demand_kva": 400,
+  "min_billing_demand_pct": 75,
+  "fixed_charge_per_kva": 300,
+  "excess_demand_penalty_per_kva": 600,
+  "tax_pct": 5,
+  "slabs": [
+    {"upto_kwh": 20000, "rate": 6.0},
+    {"upto_kwh": 50000, "rate": 7.0},
+    {"upto_kwh": null, "rate": 8.0}
+  ]
+}
