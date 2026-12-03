@@ -1,0 +1,20 @@
+2026-12-03 19:30:00,855 [INFO] Starting billing run
+2026-12-03 19:30:00,861 [WARNING] Missing meter reading for 2025-09 - estimated by linear interpolation
+2026-12-03 19:30:00,871 [WARNING] 2025-05: max demand 425.0 kVA exceeds contract 400 kVA - penalty Rs 15000
+2026-12-03 19:30:01,269 [INFO] Billing run complete: 12 months processed
+2026-12-03 19:31:05,431 [INFO] Starting billing run
+2026-12-03 19:31:05,434 [WARNING] Missing meter reading for 2025-09 - estimated by linear interpolation
+2026-12-03 19:31:05,442 [WARNING] 2025-05: max demand 425.0 kVA exceeds contract 400 kVA - penalty Rs 15000
+2026-12-03 19:31:05,792 [INFO] Billing run complete: 12 months processed
+2026-12-03 19:32:04,656 [INFO] Starting billing run
+2026-12-03 19:32:04,667 [WARNING] Missing meter reading for 2025-09 - estimated by linear interpolation
+2026-12-03 19:32:04,674 [WARNING] 2025-05: max demand 425.0 kVA exceeds contract 400 kVA - penalty Rs 15000
+2026-12-03 19:32:05,094 [INFO] Billing run complete: 12 months processed
+2026-12-03 19:33:04,545 [INFO] Starting billing run
+2026-12-03 19:33:04,555 [WARNING] Missing meter reading for 2025-09 - estimated by linear interpolation
+2026-12-03 19:33:04,562 [WARNING] 2025-05: max demand 425.0 kVA exceeds contract 400 kVA - penalty Rs 15000
+2026-12-03 19:33:04,917 [INFO] Billing run complete: 12 months processed
+2026-12-03 19:34:04,015 [INFO] Starting billing run
+2026-12-03 19:34:04,024 [WARNING] Missing meter reading for 2025-09 - estimated by linear interpolation
+2026-12-03 19:34:04,031 [WARNING] 2025-05: max demand 425.0 kVA exceeds contract 400 kVA - penalty Rs 15000
+2026-12-03 19:34:04,394 [INFO] Billing run complete: 12 months processed

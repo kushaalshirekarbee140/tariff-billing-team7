@@ -1,0 +1,204 @@
+=== Run started: Thu Dec  3 19:31:03 UTC 2026 ===
+Saved 13 rows to data/meter_readings_simulated.csv
+  month  meter_reading_kwh  max_demand_kva
+2025-03           120000.0             NaN
+2025-04           176457.0           311.0
+2025-05           235897.0           425.0
+2025-06           275023.0           218.9
+2025-07           321434.0           248.4
+2025-08           366507.0           250.9
+2025-09                NaN           256.6
+2025-10           461746.0           266.6
+2025-11           502272.0           222.5
+2025-12           538247.0           196.4
+2026-01           576967.0           207.5
+2026-02           624286.0           270.0
+2026-03           677453.0           291.2
+Test case                                     Type          Expected    Obtained  Status
+40000 kWh, 300 kVA -> total                   Normal       367,500.0   367,500.0  PASS
+20000 kWh -> energy (slab-1 edge)             Boundary     120,000.0   120,000.0  PASS
+20001 kWh -> energy (slab-2 start)            Boundary     120,007.0   120,007.0  PASS
+50000 kWh -> energy (slab-2 edge)             Boundary     330,000.0   330,000.0  PASS
+MD = 400 kVA -> penalty                       Boundary           0.0         0.0  PASS
+MD = 200 kVA -> billing demand (75% min)      Boundary         300.0       300.0  PASS
+MD 425 kVA, 59440 kWh -> total                Abnormal     567,546.0   567,546.0  PASS
+Missing Sep-2025 reading -> interpolated      Abnormal     414,126.5   414,126.5  PASS
+2026-12-03 19:31:05,431 [INFO] Starting billing run
+2026-12-03 19:31:05,434 [WARNING] Missing meter reading for 2025-09 - estimated by linear interpolation
+2026-12-03 19:31:05,442 [WARNING] 2025-05: max demand 425.0 kVA exceeds contract 400 kVA - penalty Rs 15000
+2026-12-03 19:31:05,792 [INFO] Billing run complete: 12 months processed
+ELECTRICITY BILLING SUMMARY (SIMULATED DATA)
+==================================================
+Period: 2025-04 to 2026-03
+Total energy: 557,453 kWh
+Total annual cost: Rs 5,050,012   Average: Rs 420,834/month
+Average cost per kWh: Rs 9.06
+Highest bill: 2025-05 Rs 567,546 (59,440 kWh, 425.0 kVA)
+Lowest bill:  2025-12 Rs 337,916 (35,975 kWh, 196.4 kVA)
+
+COST CONTRIBUTORS (share of annual bill)
+  Energy charge            Rs    3,681,235   72.9%
+  Demand (fixed) charge    Rs    1,113,300   22.0%
+  Tax                      Rs      240,477    4.8%
+  Excess-demand penalty    Rs       15,000    0.3%
+
+FINDINGS
+  - 1 month(s) exceeded contract demand; penalty paid Rs 15,000
+  - 19,064 kWh billed in the top slab (Rs 8.0/kWh)
+  - 1 month(s) use an estimated meter reading (affects 2 months' usage split)
+  - Minimum billing demand (75% of contract) applied in 10 month(s): paying demand charge on unused kVA
+Warnings this run: 4
+=== Run finished: Thu Dec  3 19:31:05 UTC 2026 ===
+=== Run started: Thu Dec  3 19:32:01 UTC 2026 ===
+Saved 13 rows to data/meter_readings_simulated.csv
+  month  meter_reading_kwh  max_demand_kva
+2025-03           120000.0             NaN
+2025-04           176457.0           311.0
+2025-05           235897.0           425.0
+2025-06           275023.0           218.9
+2025-07           321434.0           248.4
+2025-08           366507.0           250.9
+2025-09                NaN           256.6
+2025-10           461746.0           266.6
+2025-11           502272.0           222.5
+2025-12           538247.0           196.4
+2026-01           576967.0           207.5
+2026-02           624286.0           270.0
+2026-03           677453.0           291.2
+Test case                                     Type          Expected    Obtained  Status
+40000 kWh, 300 kVA -> total                   Normal       367,500.0   367,500.0  PASS
+20000 kWh -> energy (slab-1 edge)             Boundary     120,000.0   120,000.0  PASS
+20001 kWh -> energy (slab-2 start)            Boundary     120,007.0   120,007.0  PASS
+50000 kWh -> energy (slab-2 edge)             Boundary     330,000.0   330,000.0  PASS
+MD = 400 kVA -> penalty                       Boundary           0.0         0.0  PASS
+MD = 200 kVA -> billing demand (75% min)      Boundary         300.0       300.0  PASS
+MD 425 kVA, 59440 kWh -> total                Abnormal     567,546.0   567,546.0  PASS
+Missing Sep-2025 reading -> interpolated      Abnormal     414,126.5   414,126.5  PASS
+2026-12-03 19:32:04,656 [INFO] Starting billing run
+2026-12-03 19:32:04,667 [WARNING] Missing meter reading for 2025-09 - estimated by linear interpolation
+2026-12-03 19:32:04,674 [WARNING] 2025-05: max demand 425.0 kVA exceeds contract 400 kVA - penalty Rs 15000
+2026-12-03 19:32:05,094 [INFO] Billing run complete: 12 months processed
+ELECTRICITY BILLING SUMMARY (SIMULATED DATA)
+==================================================
+Period: 2025-04 to 2026-03
+Total energy: 557,453 kWh
+Total annual cost: Rs 5,050,012   Average: Rs 420,834/month
+Average cost per kWh: Rs 9.06
+Highest bill: 2025-05 Rs 567,546 (59,440 kWh, 425.0 kVA)
+Lowest bill:  2025-12 Rs 337,916 (35,975 kWh, 196.4 kVA)
+
+COST CONTRIBUTORS (share of annual bill)
+  Energy charge            Rs    3,681,235   72.9%
+  Demand (fixed) charge    Rs    1,113,300   22.0%
+  Tax                      Rs      240,477    4.8%
+  Excess-demand penalty    Rs       15,000    0.3%
+
+FINDINGS
+  - 1 month(s) exceeded contract demand; penalty paid Rs 15,000
+  - 19,064 kWh billed in the top slab (Rs 8.0/kWh)
+  - 1 month(s) use an estimated meter reading (affects 2 months' usage split)
+  - Minimum billing demand (75% of contract) applied in 10 month(s): paying demand charge on unused kVA
+Warnings this run: 6
+=== Run finished: Thu Dec  3 19:32:05 UTC 2026 ===
+=== Run started: Thu Dec  3 19:33:01 UTC 2026 ===
+Saved 13 rows to data/meter_readings_simulated.csv
+  month  meter_reading_kwh  max_demand_kva
+2025-03           120000.0             NaN
+2025-04           176457.0           311.0
+2025-05           235897.0           425.0
+2025-06           275023.0           218.9
+2025-07           321434.0           248.4
+2025-08           366507.0           250.9
+2025-09                NaN           256.6
+2025-10           461746.0           266.6
+2025-11           502272.0           222.5
+2025-12           538247.0           196.4
+2026-01           576967.0           207.5
+2026-02           624286.0           270.0
+2026-03           677453.0           291.2
+Test case                                     Type          Expected    Obtained  Status
+40000 kWh, 300 kVA -> total                   Normal       367,500.0   367,500.0  PASS
+20000 kWh -> energy (slab-1 edge)             Boundary     120,000.0   120,000.0  PASS
+20001 kWh -> energy (slab-2 start)            Boundary     120,007.0   120,007.0  PASS
+50000 kWh -> energy (slab-2 edge)             Boundary     330,000.0   330,000.0  PASS
+MD = 400 kVA -> penalty                       Boundary           0.0         0.0  PASS
+MD = 200 kVA -> billing demand (75% min)      Boundary         300.0       300.0  PASS
+MD 425 kVA, 59440 kWh -> total                Abnormal     567,546.0   567,546.0  PASS
+Missing Sep-2025 reading -> interpolated      Abnormal     414,126.5   414,126.5  PASS
+2026-12-03 19:33:04,545 [INFO] Starting billing run
+2026-12-03 19:33:04,555 [WARNING] Missing meter reading for 2025-09 - estimated by linear interpolation
+2026-12-03 19:33:04,562 [WARNING] 2025-05: max demand 425.0 kVA exceeds contract 400 kVA - penalty Rs 15000
+2026-12-03 19:33:04,917 [INFO] Billing run complete: 12 months processed
+ELECTRICITY BILLING SUMMARY (SIMULATED DATA)
+==================================================
+Period: 2025-04 to 2026-03
+Total energy: 557,453 kWh
+Total annual cost: Rs 5,050,012   Average: Rs 420,834/month
+Average cost per kWh: Rs 9.06
+Highest bill: 2025-05 Rs 567,546 (59,440 kWh, 425.0 kVA)
+Lowest bill:  2025-12 Rs 337,916 (35,975 kWh, 196.4 kVA)
+
+COST CONTRIBUTORS (share of annual bill)
+  Energy charge            Rs    3,681,235   72.9%
+  Demand (fixed) charge    Rs    1,113,300   22.0%
+  Tax                      Rs      240,477    4.8%
+  Excess-demand penalty    Rs       15,000    0.3%
+
+FINDINGS
+  - 1 month(s) exceeded contract demand; penalty paid Rs 15,000
+  - 19,064 kWh billed in the top slab (Rs 8.0/kWh)
+  - 1 month(s) use an estimated meter reading (affects 2 months' usage split)
+  - Minimum billing demand (75% of contract) applied in 10 month(s): paying demand charge on unused kVA
+Warnings this run: 8
+=== Run finished: Thu Dec  3 19:33:05 UTC 2026 ===
+=== Run started: Thu Dec  3 19:34:01 UTC 2026 ===
+Saved 13 rows to data/meter_readings_simulated.csv
+  month  meter_reading_kwh  max_demand_kva
+2025-03           120000.0             NaN
+2025-04           176457.0           311.0
+2025-05           235897.0           425.0
+2025-06           275023.0           218.9
+2025-07           321434.0           248.4
+2025-08           366507.0           250.9
+2025-09                NaN           256.6
+2025-10           461746.0           266.6
+2025-11           502272.0           222.5
+2025-12           538247.0           196.4
+2026-01           576967.0           207.5
+2026-02           624286.0           270.0
+2026-03           677453.0           291.2
+Test case                                     Type          Expected    Obtained  Status
+40000 kWh, 300 kVA -> total                   Normal       367,500.0   367,500.0  PASS
+20000 kWh -> energy (slab-1 edge)             Boundary     120,000.0   120,000.0  PASS
+20001 kWh -> energy (slab-2 start)            Boundary     120,007.0   120,007.0  PASS
+50000 kWh -> energy (slab-2 edge)             Boundary     330,000.0   330,000.0  PASS
+MD = 400 kVA -> penalty                       Boundary           0.0         0.0  PASS
+MD = 200 kVA -> billing demand (75% min)      Boundary         300.0       300.0  PASS
+MD 425 kVA, 59440 kWh -> total                Abnormal     567,546.0   567,546.0  PASS
+Missing Sep-2025 reading -> interpolated      Abnormal     414,126.5   414,126.5  PASS
+2026-12-03 19:34:04,015 [INFO] Starting billing run
+2026-12-03 19:34:04,024 [WARNING] Missing meter reading for 2025-09 - estimated by linear interpolation
+2026-12-03 19:34:04,031 [WARNING] 2025-05: max demand 425.0 kVA exceeds contract 400 kVA - penalty Rs 15000
+2026-12-03 19:34:04,394 [INFO] Billing run complete: 12 months processed
+ELECTRICITY BILLING SUMMARY (SIMULATED DATA)
+==================================================
+Period: 2025-04 to 2026-03
+Total energy: 557,453 kWh
+Total annual cost: Rs 5,050,012   Average: Rs 420,834/month
+Average cost per kWh: Rs 9.06
+Highest bill: 2025-05 Rs 567,546 (59,440 kWh, 425.0 kVA)
+Lowest bill:  2025-12 Rs 337,916 (35,975 kWh, 196.4 kVA)
+
+COST CONTRIBUTORS (share of annual bill)
+  Energy charge            Rs    3,681,235   72.9%
+  Demand (fixed) charge    Rs    1,113,300   22.0%
+  Tax                      Rs      240,477    4.8%
+  Excess-demand penalty    Rs       15,000    0.3%
+
+FINDINGS
+  - 1 month(s) exceeded contract demand; penalty paid Rs 15,000
+  - 19,064 kWh billed in the top slab (Rs 8.0/kWh)
+  - 1 month(s) use an estimated meter reading (affects 2 months' usage split)
+  - Minimum billing demand (75% of contract) applied in 10 month(s): paying demand charge on unused kVA
+Warnings this run: 10
+=== Run finished: Thu Dec  3 19:34:04 UTC 2026 ===

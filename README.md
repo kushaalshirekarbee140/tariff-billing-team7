@@ -1,1 +1,1 @@
-# Team 24 - Electricity Billing and Tariff Analysis for an Institution
+# Team 7 - Electricity Billing and Tariff Analysis for an Institution

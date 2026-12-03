@@ -1,0 +1,20 @@
+ELECTRICITY BILLING SUMMARY (SIMULATED DATA)
+==================================================
+Period: 2025-04 to 2026-03
+Total energy: 557,453 kWh
+Total annual cost: Rs 5,050,012   Average: Rs 420,834/month
+Average cost per kWh: Rs 9.06
+Highest bill: 2025-05 Rs 567,546 (59,440 kWh, 425.0 kVA)
+Lowest bill:  2025-12 Rs 337,916 (35,975 kWh, 196.4 kVA)
+
+COST CONTRIBUTORS (share of annual bill)
+  Energy charge            Rs    3,681,235   72.9%
+  Demand (fixed) charge    Rs    1,113,300   22.0%
+  Tax                      Rs      240,477    4.8%
+  Excess-demand penalty    Rs       15,000    0.3%
+
+FINDINGS
+  - 1 month(s) exceeded contract demand; penalty paid Rs 15,000
+  - 19,064 kWh billed in the top slab (Rs 8.0/kWh)
+  - 1 month(s) use an estimated meter reading (affects 2 months' usage split)
+  - Minimum billing demand (75% of contract) applied in 10 month(s): paying demand charge on unused kVA

@@ -1,0 +1,9 @@
+Test case                                     Type          Expected    Obtained  Status
+40000 kWh, 300 kVA -> total                   Normal       367,500.0   367,500.0  PASS
+20000 kWh -> energy (slab-1 edge)             Boundary     120,000.0   120,000.0  PASS
+20001 kWh -> energy (slab-2 start)            Boundary     120,007.0   120,007.0  PASS
+50000 kWh -> energy (slab-2 edge)             Boundary     330,000.0   330,000.0  PASS
+MD = 400 kVA -> penalty                       Boundary           0.0         0.0  PASS
+MD = 200 kVA -> billing demand (75% min)      Boundary         300.0       300.0  PASS
+MD 425 kVA, 59440 kWh -> total                Abnormal     567,546.0   567,546.0  PASS
+Missing Sep-2025 reading -> interpolated      Abnormal     414,126.5   414,126.5  PASS
